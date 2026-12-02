@@ -3,7 +3,7 @@
 **A small always-on-top grind tracker for MapleStory Classic.** It shows your EXP per hour, the mesos and loot you pick up (and what the loot is worth), the potions you drink, and your real profit per hour. It also has a buff timer with rebuff reminders.
 
 <p align="center">
-  <img src="docs/demo.gif" alt="Maple Tracker counting EXP, loot and potions, flagging a rebuff, then switching to mini mode" width="460">
+  <img src="docs/demo-v2.gif" alt="Maple Tracker counting EXP, loot and potions, flagging a rebuff, then switching to mini mode" width="460">
 </p>
 
 <p align="center">
